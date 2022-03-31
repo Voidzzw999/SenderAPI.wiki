@@ -1,0 +1,3 @@
+# ...
+
+You should use this API, because it gives you functionality, like Coloring, get the ease of using Logs, Warns, Errors! It also has the "broadcast" method in which you can make an announcement.
